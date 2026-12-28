@@ -62,6 +62,7 @@
 - [x] スクレイパー (GitHub, Zenn, Qiita, Note, Reddit)
 - [x] UI (GitHub風ダークテーマ + 野球励ましメッセージ)
 - [x] DBスキーマ (owner_id, is_public対応)
+- [x] 公開ダッシュボード機能 (is_public)
 - [x] 免責事項 (README + フッター)
 - [x] プラットフォーム対応 (開発者向け + 一般向け)
 - [x] Cloudflare Access認証 (One-time PIN)
@@ -73,7 +74,6 @@
 - [ ] パワプロ風アバター生成コンポーネント
 - [ ] アバターカスタマイズ機能
 - [ ] 手動エンゲージメント入力UI (X, Instagram等)
-- [ ] 公開ダッシュボード機能 (is_public)
 - [ ] 投稿削除UI
 - [ ] 通知機能（急にバズった時）
 - [ ] 埋め込みウィジェット
