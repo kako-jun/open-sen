@@ -2,6 +2,7 @@
   "name": "open-sen-web",
   "type": "module",
   "version": "0.1.0",
+  "license": "UNLICENSED",
   "private": true,
   "scripts": {
     "dev": "astro dev",
