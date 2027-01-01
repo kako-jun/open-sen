@@ -1,5 +1,10 @@
 # open-sen
 
+<p>
+  <a href="https://nostalgic.llll-ll.com"><img src="https://api.nostalgic.llll-ll.com/visit?action=increment&id=github-ff3f9bb0&format=image&theme=github" alt="Visitors" align="middle"></a>
+  <a href="https://nostalgic.llll-ll.com/yokoso"><img src="https://api.nostalgic.llll-ll.com/yokoso?action=get&id=github-ff3f9bb0&format=image" alt="Welcome" align="middle"></a>
+</p>
+
 **プロモーション活動を記録・可視化するダッシュボード**
 
 > 野球の「オープン戦」にかけて:
